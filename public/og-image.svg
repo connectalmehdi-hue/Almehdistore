@@ -1,0 +1,18 @@
+<svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#ffffff"/>
+  <rect width="1200" height="8" fill="#1a2744"/>
+  <rect y="622" width="1200" height="8" fill="#1a2744"/>
+  
+  <!-- Brand block -->
+  <rect x="480" y="200" width="240" height="240" rx="24" fill="#1a2744"/>
+  <text x="600" y="355" font-family="Arial Black, Arial" font-weight="900" font-size="100" fill="white" text-anchor="middle">AM</text>
+  
+  <!-- Brand name -->
+  <text x="600" y="490" font-family="Arial Black, Arial" font-weight="900" font-size="52" fill="#1a2744" text-anchor="middle">AL MEHDI STORE</text>
+  <text x="600" y="540" font-family="Arial, sans-serif" font-size="24" fill="#6b7280" text-anchor="middle">Premium Products • Trusted Quality</text>
+  <text x="600" y="580" font-family="Arial, sans-serif" font-size="18" fill="#2563eb" text-anchor="middle">🚚 Cash on Delivery — All Over Pakistan</text>
+  
+  <!-- Decorative elements -->
+  <circle cx="80" cy="80" r="60" fill="#e8f0fe" opacity="0.5"/>
+  <circle cx="1120" cy="550" r="80" fill="#e8f0fe" opacity="0.5"/>
+</svg>
